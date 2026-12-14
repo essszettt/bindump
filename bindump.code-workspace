@@ -1,0 +1,38 @@
+{
+	"folders": [
+		{
+			"name": "MAIN",
+			"path": "."
+		},
+		{
+			"name": "LIB",
+			"path": "../../lib"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"zxn.h": "c",
+			"errno.h": "c",
+			"stdlib.h": "c",
+			"z80.h": "c",
+			"input.h": "c",
+			"stdio.h": "c",
+			"zxn_utils.h": "c",
+			"esxdos.h": "c",
+			"sysvar.h": "c",
+			"libgen.h": "c",
+			"arch.h": "c",
+			"stddef.h": "c",
+			"rect.h": "c",
+			"intrinsic.h": "c",
+			"bindump.h": "c",
+			"string.h": "c",
+			"libzxn.h": "c",
+			"ioctl.h": "c",
+			"input_zx.h": "c",
+			"conio.h": "c",
+			"zx.h": "c",
+			"spectrum.h": "c"
+		}
+	}
+}

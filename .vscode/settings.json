@@ -16,7 +16,12 @@
         "intrinsic.h": "c",
         "bindump.h": "c",
         "string.h": "c",
-        "libzxn.h": "c"
+        "libzxn.h": "c",
+        "ioctl.h": "c",
+        "input_zx.h": "c",
+        "conio.h": "c",
+        "zx.h": "c",
+        "spectrum.h": "c"
     },
     "C_Cpp.default.includePath": [
         "${z88dk}\\z88dk\\include"
