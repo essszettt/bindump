@@ -84,24 +84,14 @@
 /*============================================================================*/
 
 /*----------------------------------------------------------------------------*/
-/* nibble2hex()                                                               */
-/*----------------------------------------------------------------------------*/
-char_t nibble2hex(uint8_t uiValue)
-{
-  static const char_t g_acHexDigits[] = "0123456789ABCDEF";
-  return g_acHexDigits[uiValue & 0x0F];
-}
-
-
-/*----------------------------------------------------------------------------*/
 /* byte2hex()                                                                 */
 /*----------------------------------------------------------------------------*/
 int byte2hex(uint8_t uiByte, char_t* acHex)
 {
   if (0 != acHex)
   {
-    acHex[0] = nibble2hex((uiByte >> 4) & 0x0F);
-    acHex[1] = nibble2hex(uiByte & 0x0F);
+    acHex[0] = zxn_nibble2hex((uiByte >> 4) & 0x0F);
+    acHex[1] = zxn_nibble2hex(uiByte & 0x0F);
     return EOK;
   }
 

@@ -250,34 +250,12 @@ typedef struct _appstate
 /*============================================================================*/
 
 /*!
-Mit dieser Funktion kann eine numerischer Wert in eine hexadezimale Ziffer
-transformiert werden.
-@param uiValue Zu transformierender Wert (nur das Low-Nibble wird verwendet)
-@return Transformierte Hexadezimalziffer
-*/
-char_t nibble2hex(uint8_t uiValue);
-
-/*!
 This function render a raw byte to a hexadecimal representation
 @param uiByte [IN] Byte to render
 @param acHex [OUT] Hexadecimal representation
 @return EOK = no error
 */
 int byte2hex(uint8_t uiByte, char_t* acHex);
-
-/*!
-This function checks if a given value is between the limits of a given interval
-(uiMin <= uiVal <= uiMax).
-@param uiVal Value to check
-@param uiMin Lower limit of the interval
-@param uiMax Upper limit of the interval
-@return "true" - value is within the interval;
-        "false" - value is outside of interval
-*/
-inline bool between_uint8(uint8_t uiVal, uint8_t uiMin, uint8_t uiMax)
-{
-  return (uiMin <= uiVal) && (uiVal <= uiMax);
-}
 
 /*!
 Mit dieser Funktion kann geprueft werden, ob ein Wert in einem bestimmten

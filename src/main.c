@@ -60,6 +60,10 @@
 /*============================================================================*/
 /*                               Defines                                      */
 /*============================================================================*/
+#if defined(__SDCC)
+/* warning 323: Function main should be void main(void) or int main(void) */
+#pragma disable_warning 323
+#endif
 
 /*============================================================================*/
 /*                               Namespaces                                   */
@@ -490,8 +494,8 @@ int showInfo(void)
   if (ESX_DOSVERSION_NEXTOS_48K != (uiVersion = esx_m_dosversion()))
   {
     snprintf(acBuffer, sizeof(acBuffer), "NextOS %u.%02u",
-             ESX_DOSVERSION_NEXTOS_MAJOR(uiVersion),
-             ESX_DOSVERSION_NEXTOS_MINOR(uiVersion));
+             zxn_bcd2bin(ESX_DOSVERSION_NEXTOS_MAJOR(uiVersion)),
+             zxn_bcd2bin(ESX_DOSVERSION_NEXTOS_MINOR(uiVersion)));
   }
   else
   {
@@ -500,6 +504,7 @@ int showInfo(void)
 
   //      0.........1.........2.........3.
   printf(" Version %s (%s)\n", VER_FILEVERSION_STR, acBuffer);
+  printf(" Version %s (%s)\n", ZXN_VERSION_STR, ZXN_PRODUCTNAME_STR);
   printf(" Stefan Zell (info@diezells.de)\n");
 
   return EOK;

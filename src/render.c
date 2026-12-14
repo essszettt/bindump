@@ -223,7 +223,7 @@ static uint16_t renderFrame_85(
     {
       if (between_uint32(pRead->uiAddr + i, pRead->uiLower, pRead->uiUpper, 1))
       {
-        *acIdx++ = (between_uint8(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
+        *acIdx++ = (ZXN_BETWEEN(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
       }
       else
       {
@@ -280,7 +280,7 @@ static uint16_t renderFrame_80(
     {
       if (between_uint32(pRead->uiAddr + i, pRead->uiLower, pRead->uiUpper, 1))
       {
-        *acIdx++ = (between_uint8(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
+        *acIdx++ = (ZXN_BETWEEN(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
       }
       else
       {
@@ -340,7 +340,7 @@ static uint16_t renderFrame_64(
     {
       if (between_uint32(pRead->uiAddr + i, pRead->uiLower, pRead->uiUpper, 1))
       {
-        *acIdx++ = (between_uint8(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
+        *acIdx++ = (ZXN_BETWEEN(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
       }
       else
       {
@@ -392,7 +392,7 @@ static uint16_t renderFrame_32(
     {
       if (between_uint32(pRead->uiAddr + i, pRead->uiLower, pRead->uiUpper, 1))
       {
-        *acIdx++ = (between_uint8(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
+        *acIdx++ = (ZXN_BETWEEN(pRead->uiData[i], cFIRST_CHAR, cLAST_CHAR) ? pRead->uiData[i] : '.');
       }
       else
       {
