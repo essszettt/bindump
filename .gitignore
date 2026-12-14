@@ -1,0 +1,5 @@
+build/bindump
+build/*.o
+build/*.map
+build/*.sym
+src/*.lis
